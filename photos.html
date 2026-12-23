@@ -65,6 +65,9 @@
   @media(max-width:820px){.gallery{columns:2}}
   @media(max-width:520px){.gallery{columns:1}}
   .shot{break-inside:avoid;margin-bottom:18px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel);position:relative}
+  /* .lead opens a new column on wide screens and stays with the card after it */
+  .shot.lead{break-after:avoid}
+  @media(min-width:821px){.shot.lead{break-before:column}}
   .shot .ph{width:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1c2541,#0d1324);position:relative;overflow:hidden}
   .shot .ph svg{width:46px;height:46px;opacity:.5}
   .shot .ph::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M0 20 L40 20 M20 0 L20 40' stroke='%23ffffff' stroke-width='.5' opacity='.05'/%3E%3C/svg%3E")}
@@ -147,15 +150,16 @@
 <section>
   <div class="wrap reveal">
     <div class="gallery" id="gallery">
-      <div class="shot" data-base="lab-photo-day-2026" data-count="4" data-ext="jpg" data-caption="Lab photo day" data-year="2026"></div>
+      <div class="shot" data-base="lab-photo-day-1-2026" data-count="4" data-ext="jpg" data-caption="Lab photo day 1" data-year="2026"></div>
+      <div class="shot" data-base="lab-photo-day-2-2026" data-count="4" data-ext="jpg" data-caption="Lab photo day 2" data-year="2026"></div>
       <div class="shot" data-base="science-festival-2026" data-count="4" data-ext="jpg" data-caption="GSMSE-MSTP Science Festival" data-year="2026"></div>
       <div class="shot" data-base="chankyu-bday-2026" data-count="3" data-ext="jpg" data-caption="Chankyu's birthday" data-year="2026"></div>
-      <div class="shot" data-base="christmas-tree-2026" data-count="3" data-ext="jpg" data-caption="Our Christmas tree" data-year="2026"></div>
       <div class="shot" data-base="lab-dinner-2026" data-count="1" data-ext="jpg" data-caption="Lab dinner" data-year="2026"></div>
       <div class="shot" data-base="gsmse-mstp-workshop-2026" data-count="7" data-ext="jpg" data-caption="GSMSE–MSTP workshop, Sono Belle Byeonsan" data-year="2026"></div>
       <div class="shot" data-base="merel-farewell-2026" data-count="3" data-ext="jpg" data-caption="Farewell party for Merel" data-year="2026"></div>
       <div class="shot" data-base="kaimed-kchamp-dinner-2026" data-count="1" data-ext="jpg" data-caption="Dinner with KAIMED–KCHAMP students" data-year="2026"></div>
       <div class="shot" data-base="surf-students-2026" data-count="1" data-ext="jpg" data-caption="Meeting this summer's SURF students" data-year="2026"></div>
+      <div class="shot lead" data-base="christmas-tree-2026" data-count="3" data-ext="jpg" data-caption="Our Christmas tree" data-year="2026"></div>
       <div class="shot" data-base="seoul-hospital-meeting-2026" data-count="3" data-ext="jpeg" data-caption="Meeting with collaborators, Samsung Medical Center" data-year="2026"></div>
       <div class="shot" data-base="teachers-day-2025" data-count="2" data-ext="jpg" data-caption="Teachers' Day" data-year="2025"></div>
       <div class="shot" data-base="kyunghwan-defense-2025" data-count="1" data-ext="jpg" data-caption="Kyung-Hwan's Ph.D. defense" data-year="2025"></div>
